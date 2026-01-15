@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Karan Shah;;;
+FN:Karan Shah
+ORG:K K Steels
+TEL;TYPE=work,voice;VALUE=uri;tel:9987892312
+EMAIL:karan@gmail.com   
+REV:20250317T061112Z
+END:VCARD

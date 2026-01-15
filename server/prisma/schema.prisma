@@ -1,0 +1,206 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model user {
+  id                Int      @id @default(autoincrement())
+  role              String   @default("user")
+  name              String
+  username          String   @unique
+  email             String   @unique
+  phoneno           String
+  password          String?
+  isVerified        Boolean  @default(false)
+  verificationToken String?
+  paymentId         String?
+  paymentStatus     String   @default("unpaid")
+  phoneVerified     Boolean  @default(false)
+  payments Payment[] @relation("UserPayment")
+  aboutMe           AboutMe?
+  contact        Contact?
+  profilePicture ProfilePicture?
+  qrCodes        QRCode?
+  service        Service?
+  vcf            Vcf?
+}
+
+model Payment {
+  id                  Int       @id @default(autoincrement())
+  userId              Int?       
+  adminId             Int?       
+  amount              Float
+  currency            String    @default("INR")
+  status              String    @default("unpaid")
+  createdAt           DateTime  @default(now())
+  razorpayPaymentId   String?   @unique
+  razorpayOrderId     String?   @unique
+  invoiceId           String?   @unique
+  subscriptionEndDate DateTime?
+  user                user?     @relation("UserPayment", fields: [userId], references: [id])
+  admin               Admin?    @relation("AdminPayment", fields: [adminId], references: [id])
+}
+
+model Admin {
+  id          Int      @id @default(autoincrement())
+  role              String   @default("admin")
+  name        String
+  username    String   @unique
+  email       String   @unique
+  phoneno     String
+  password    String?
+  isVerified  Boolean  @default(false)
+  verificationToken String?
+  phoneVerified Boolean @default(false)
+  paymentStatus String  @default("unpaid")
+  paymentId         String?
+  company     Company? @relation("AdminCompany") // Remove fields attribute here
+  companyId   Int?     @unique
+  payments Payment[] @relation("AdminPayment")
+  businessCards BusinessCard[] @relation("AdminBusinessCards")
+}
+
+model Company {
+  id             Int       @id @default(autoincrement())
+  mapLink        String?
+  companyName           String
+  companyAddress        String?
+  companyWebsite        String?
+  industry       String?
+  companylogoFileName String?
+  companylogoFilePath String?
+  color                 String?
+  adminId        Int       @unique
+  admin          Admin?     @relation("AdminCompany", fields: [adminId], references: [id])
+}
+
+model BusinessCard {
+  id             Int       @id @default(autoincrement())
+  adminId        Int       
+  username       String?
+  name           String
+  email          String   @unique
+  phoneno        String
+  introduction   String?
+  designation    String?
+  department     String?
+  vaccinated     Boolean         @default(false)
+  service        Service?  
+  qrCode         QRCode?
+  contact        Contact?
+  profilePicture ProfilePicture?
+  vcf            Vcf?
+  admin          Admin     @relation("AdminBusinessCards", fields: [adminId], references: [id]) 
+
+  @@map("business_cards")
+}
+
+
+model AboutMe {  
+  id             Int             @id @default(autoincrement())  
+  introduction   String?
+  companyName    String?
+  companyAddress String?
+  designation    String?
+  vaccinated     Boolean         @default(false)
+  userId         Int             @unique
+  businessCardId Int?            @unique
+  color          String?
+  user           user            @relation(fields: [userId], references: [id])
+
+  @@map("about_me")
+}
+
+model Service {
+  id            Int     @id @default(autoincrement())
+  introduction  String?
+  userId         Int?   @unique // Make it optional
+  businessCardId Int?   @unique
+  serviceName1  String?
+  serviceName10 String?
+  serviceName2  String?
+  serviceName3  String?
+  serviceName4  String?
+  serviceName5  String?
+  serviceName6  String?
+  serviceName7  String?
+  serviceName8  String?
+  serviceName9  String?
+
+  user           user?            @relation(fields: [userId], references: [id]) // Make it nullable
+  businessCard  BusinessCard? @relation(fields: [businessCardId], references: [id])
+
+  @@map("service")
+}
+
+
+model QRCode {
+  id        Int      @id @default(autoincrement())  
+  fileName  String?
+  filePath  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  userId         Int?   @unique // Make it optional
+  businessCardId Int?  @unique
+  upiId     String?
+  user           user?            @relation(fields: [userId], references: [id]) // Make it nullable
+  businessCard  BusinessCard? @relation(fields: [businessCardId], references: [id])
+
+  @@map("qr_codes")
+}
+
+model Contact {
+  id        Int     @id @default(autoincrement())
+  mapLink   String?
+  userId         Int?   @unique // Make it optional
+  businessCardId Int?  @unique
+  instagram String?
+  facebook  String?
+  indeed    String?
+  twitter   String?
+  youtube   String?
+  dribble   String?
+  linkedin  String?
+  dropbox   String?
+  github    String?
+  behance   String?
+  snapchat  String?
+  website   String?
+  user           user?            @relation(fields: [userId], references: [id]) // Make it nullable
+  businessCard  BusinessCard? @relation(fields: [businessCardId], references: [id])
+
+  @@map("contact")
+}
+
+model ProfilePicture {
+  id           Int      @id @default(autoincrement())
+  pfpFileName  String?
+  pfpFilePath  String?
+  logoFileName String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  userId         Int?   @unique // Make it optional
+  businessCardId Int?   @unique
+  logoFilePath String?
+  user           user?            @relation(fields: [userId], references: [id]) // Make it nullable
+  businessCard  BusinessCard? @relation(fields: [businessCardId], references: [id])
+
+  @@map("profile_picture")
+}
+
+model Vcf {
+  id        Int      @id @default(autoincrement())  
+  vcfData   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  userId         Int?   @unique // Make it optional
+  businessCardId Int?  @unique
+  user           user?            @relation(fields: [userId], references: [id]) // Make it nullable
+  businessCard  BusinessCard? @relation(fields: [businessCardId], references: [id])
+
+  @@map("vcf")
+}

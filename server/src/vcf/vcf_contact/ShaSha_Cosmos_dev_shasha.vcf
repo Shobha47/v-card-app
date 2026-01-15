@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+N:shasha;;;
+FN:shasha
+ORG:ShashaTech
+TEL;TYPE=work,voice;VALUE=uri;tel:9191919191
+EMAIL:shasha@gmail.com   
+REV:20250311T071003Z
+END:VCARD

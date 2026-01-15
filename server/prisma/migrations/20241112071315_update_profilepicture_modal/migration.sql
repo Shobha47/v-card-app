@@ -1,0 +1,5 @@
+-- AlterTable
+ALTER TABLE "profile_picture" ALTER COLUMN "pfpFileName" DROP NOT NULL,
+ALTER COLUMN "pfpFilePath" DROP NOT NULL,
+ALTER COLUMN "logoFileName" DROP NOT NULL,
+ALTER COLUMN "logoFilePath" DROP NOT NULL;

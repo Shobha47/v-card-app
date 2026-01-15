@@ -1,0 +1,326 @@
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+
+  //   console.log("handlesubmit service", service, contact);
+
+  //   if (service.id && contact.id) {
+  //     try {
+  //       const token = sessionStorage.getItem("token"); // Assuming the token is stored in sessionStorage
+  //       if (!token) {
+  //         setError("No token found. Please log in.");
+  //         return navigate("/signin");
+  //       }
+
+  //       const response = await api.put(
+  //         "/service/team/update",
+  //         { cardData, ...service },
+  //         {
+  //           headers: {
+  //             Authorization: token,
+  //           },
+  //         }
+  //       );
+
+  //       setMessage(
+  //         response.data.message || "Team Service updated successfully!"
+  //       );
+
+  //       console.log("SETNESSAGE", response.data.message);
+  //       // Scroll to the top of the page
+  //       //window.scrollTo({ top: 0, behavior: 'smooth' });
+  //     } catch (error) {
+  //       console.log("Error in Update Team Service");
+  //     }
+  //   } else {
+  //     try {
+  //       const token = sessionStorage.getItem("token"); // Assuming the token is stored in sessionStorage
+  //       if (!token) {
+  //         setError("No token found. Please log in.");
+  //         return navigate("/signin");
+  //       }
+
+  //       // const response = await api.post(
+  //       //   "/service/team/create",
+  //       //   { cardData, ...service },
+  //       //   {
+  //       //     headers: {
+  //       //       Authorization: token,
+  //       //     },
+  //       //   }
+  //       // );
+
+  //       const response = await Promise.all([
+  //         api.post(
+  //           "/service/team/create",
+  //           { cardData, ...service },
+  //           { headers: { Authorization: token } }
+  //         ),
+  //         api.post(
+  //           "/contact/team/create",
+  //           { cardData, ...contact },
+  //           { headers: { Authorization: token } }
+  //         ),
+  //       ]);
+
+  //       console.log("Service Payload:", { cardData, ...service });
+  //       console.log("Contact Payload:", { cardData, ...contact });
+
+  //       //alert('Service Me Created successfully!');
+  //       console.log("SETMESSAGE RESPONSE", response);
+
+  //       // Extract messages safely
+  //       const serviceMessage =
+  //         response[0]?.data?.message || "Service creation response missing!";
+  //       const contactMessage =
+  //         response[1]?.data?.message || "Contact creation response missing!";
+
+  //       // Combine messages or use a fallback
+  //       setMessage(`${serviceMessage} ${contactMessage}`);
+
+  //       console.log("SETMESSAGE", serviceMessage, contactMessage);
+
+  //       // Close modal after success
+  //       setTimeout(() => {
+  //         onClose(); // ✅ Close modal after success
+  //       }, 5000);
+  //     } catch (error) {
+  //       console.error(
+  //         "Error in Create Team Service:",
+  //         error.response?.data || error.message
+  //       );
+  //       setError(
+  //         error.response?.data?.message || "Failed to create team service."
+  //       );
+  //     }
+  //   }
+  // };
+
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+
+  //   console.log("handlesubmit service", service, contact);
+  //   console.log("Before API call, cardData:", cardData);
+
+  //   if (!cardData || !cardData.id) {
+  //     setError("Card data is missing. Please try again.");
+  //     return;
+  //   }
+
+  //   const token = sessionStorage.getItem("token"); // Retrieve token
+  //   if (!token) {
+  //     setError("No token found. Please log in.");
+  //     return navigate("/signin");
+  //   }
+
+  //   // ✅ First-time creation: Ensure BOTH service & contact are filled
+  //   if (!service.id && !contact.id) {
+  //     if (!service || Object.keys(service).length === 0) {
+  //       setError("Please fill in the service details.");
+  //       return;
+  //     }
+
+  //     if (!contact || Object.keys(contact).length === 0) {
+  //       setError("Please fill in the contact details.");
+  //       return;
+  //     }
+
+  //     try {
+  //       // Create both Service & Contact
+  //       const [serviceResponse, contactResponse] = await Promise.all([
+  //         api.post(
+  //           "/service/team/create",
+  //           { ...service, cardId: cardData.id, cardData },
+  //           { headers: { Authorization: token } }
+  //         ),
+  //         api.post(
+  //           "/contact/team/create",
+  //           { ...contact, cardId: cardData.id, cardData },
+  //           { headers: { Authorization: token } }
+  //         ),
+  //       ]);
+
+  //       console.log("Service Payload:", { cardData, ...service });
+  //       console.log("Contact Payload:", { cardData, ...contact });
+  //       console.log("SETMESSAGE RESPONSE", serviceResponse, contactResponse);
+
+  //       // Extract messages safely
+  //       const serviceMessage =
+  //         serviceResponse[0]?.data?.message || "Service created successfully!";
+  //       const contactMessage =
+  //         contactResponse[1]?.data?.message || "Contact created successfully!";
+
+  //       setService((prev) => ({
+  //         ...prev,
+  //         id: serviceResponse?.data?.newService?.id,
+  //       }));
+  //       setContact((prev) => ({
+  //         ...prev,
+  //         id: contactResponse?.data?.contact?.id,
+  //       }));
+
+  //       setOriginalService(serviceResponse?.data?.newService); // Save initial service data
+  //       setOriginalContact(contactResponse?.data?.contact); // Save initial contact data
+
+  //       // Combine messages
+  //       setMessage(`${serviceMessage} ${contactMessage}`);
+
+  //       console.log("SETMESSAGE", serviceMessage, contactMessage);
+
+  //       // Close modal after success
+  //       setTimeout(() => {
+  //         onClose();
+  //       }, 5000);
+  //     } catch (error) {
+  //       console.error(
+  //         "Error in Create Team Service:",
+  //         error.response?.data || error.message
+  //       );
+  //       setError(
+  //         error.response?.data?.message || "Failed to create team service."
+  //       );
+  //     }
+  //   }
+  //   // ✅ Updates: Allow updating either service or contact
+  //   else {
+  //     try {
+  //       const requests = [];
+
+  //       console.log("originalService:", originalService);
+  //       console.log("originalContact:", originalContact);
+
+  //       if (
+  //         service.id &&
+  //         JSON.stringify(service) !== JSON.stringify(originalService)
+  //       ) {
+  //         requests.push(
+  //           api.put(
+  //             "/service/team/update",
+  //             { cardId: cardData.id, ...service },
+  //             { headers: { Authorization: token } }
+  //           )
+  //         );
+  //       }
+
+  //       if (
+  //         contact.id &&
+  //         JSON.stringify(contact) !== JSON.stringify(originalContact)
+  //       ) {
+  //         requests.push(
+  //           api.put(
+  //             "/contact/team/update",
+  //             { cardId: cardData.id, ...contact },
+  //             { headers: { Authorization: token } }
+  //           )
+  //         );
+  //       }
+
+  //       console.log("originalService".originalService);
+  //       console.log("originalService".originalService);
+
+  //       const response = await Promise.all(requests);
+
+  //       console.log("SETMESSAGE RESPONSE", response);
+
+  //       // Extract messages safely
+  //       const serviceMessage =
+  //         response[0]?.data?.message || "Service updated successfully!";
+  //       const contactMessage =
+  //         response[1]?.data?.message || "Contact updated successfully!";
+
+  //       // Combine messages
+  //       setMessage(`${serviceMessage} ${contactMessage}`);
+
+  //       console.log("SETMESSAGE", serviceMessage, contactMessage);
+
+  //       // Close modal after success
+  //       setTimeout(() => {
+  //         onClose();
+  //       }, 5000);
+  //     } catch (error) {
+  //       console.error(
+  //         "Error in Update Team Service:",
+  //         error.response?.data || error.message
+  //       );
+  //       setError(
+  //         error.response?.data?.message || "Failed to update team service."
+  //       );
+  //     }
+  //   }
+  // };
+
+    // Get Service Info For the User
+  useEffect(() => {
+    if (!cardData?.id) return;
+    if (cardData?.id) {
+      // Ensure aboutMeId is defined before making the request
+      const fetchServiceData = async () => {
+        try {
+          const token = sessionStorage.getItem("token");
+          if (!token) {
+            setError("No token found. Please log in.");
+            return navigate("/signin");
+          }
+
+          // const response = await axios.get(`http://localhost:3002/service/${aboutMeId}`, {
+          //     headers: {
+          //         Authorization: token
+          //     }
+          // });
+
+          const response = await api.get(`/service/team/${cardData.id}`); // Using the custom API instance
+
+          // Check if the response has no data and set loading state accordingly
+          if (response.data && Object.keys(response.data).length === 0) {
+          } else {
+            setService(response.data);
+            setOriginalService(response?.data); // Save initial service data
+            console.log("Service Response", response.data);
+          }
+        } catch (error) {
+          console.error("Error in fetching team service data:", error);
+          //setError('Failed to load service data.');
+        } finally {
+        }
+      };
+
+      fetchServiceData();
+    }
+  }, [cardData, message]); // Make sure useEffect runs only after aboutMeId is available
+
+  useEffect(() => {
+    if (!cardData?.id) return;
+    if (cardData?.id) {
+      // Ensure aboutMeId is defined before making the request
+      const fetchContactData = async () => {
+        try {
+          const token = sessionStorage.getItem("token");
+          if (!token) {
+            setError("No token found. Please log in.");
+            return navigate("/signin");
+          }
+
+          // const response = await axios.get(`http://localhost:3002/service/${aboutMeId}`, {
+          //     headers: {
+          //         Authorization: token
+          //     }
+          // });
+
+          const response = await api.get(`/contact/team/${cardData.id}`); // Using the custom API instance
+
+          // Check if the response has no data and set loading state accordingly
+          if (response.data && Object.keys(response.data).length === 0) {
+          } else {
+            setContact(response.data);
+            setOriginalContact(response?.data);
+            console.log("Contact Response", response.data);
+          }
+        } catch (error) {
+          console.error("Error in fetching team contach data:", error);
+          //setError('Failed to load service data.');
+        } finally {
+        }
+      };
+
+      fetchContactData();
+    }
+  }, [cardData, message]); // Make sure useEffect runs only after aboutMeId is available

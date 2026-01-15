@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+N:nobel P;;;
+FN:nobel P
+ORG:Nobel P
+TEL;TYPE=work,voice;VALUE=uri;tel:9090909090
+EMAIL:nobleprinting.website@gmail.com   
+REV:20241125T120500Z
+END:VCARD

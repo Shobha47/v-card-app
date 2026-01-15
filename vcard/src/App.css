@@ -1,0 +1,11415 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.contact-lnks {
+
+  display: flex;
+
+  flex-direction: row;
+
+}
+
+.contact-lnks {
+
+  position: relative;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 70px;
+
+  z-index: 10;
+
+}
+
+.license{
+
+position: absolute;
+
+  bottom: 0;
+
+  margin-bottom: 0;
+
+  font-size: 12px;
+
+  color: #333;
+
+z-index:999;
+
+text-align:center;
+
+padding: 0 5px;
+
+width:100%;
+
+}
+
+.license a{
+
+text-decoration:none;
+
+color:#333;
+
+}
+
+.text a{
+
+color:#f5c000;
+
+}
+
+.text a:hover{
+
+color:#333;
+
+}
+
+.pb0 p{
+	margin-bottom: 0px;
+	padding: 2px;
+}
+
+.pb-0h h4{
+	margin-bottom: 0px;
+	padding: 2px;
+}
+
+.theme {
+	padding: 2px 2px;
+    margin: 4px;
+}
+
+.fixed {
+    z-index: 9999;
+}
+
+.input {
+	border: 2px solid transparent;
+	width: 15em;
+	height: 2.5em;
+	padding-left: 0.8em;
+	outline: none;
+	overflow: hidden;
+	background-color: #F3F3F3;
+	border-radius: 10px;
+	transition: all 0.5s;
+  }
+  
+.input:hover,
+.input:focus {
+	border: 2px solid #4A9DEC;
+	box-shadow: 0px 0px 0px 7px rgb(74, 157, 236, 20%);
+	background-color: white;
+  }  
+
+@keyframes error-shake {
+	0% { transform: translateX(0); }
+	20% { transform: translateX(-8px); }
+	40% { transform: translateX(8px); }
+	60% { transform: translateX(-8px); }
+	80% { transform: translateX(8px); }
+	100% { transform: translateX(0); }
+  }
+  
+  .error-shake {
+	animation: error-shake 0.5s ease-in-out; /* 0.5s duration for the shake */
+	animation-iteration-count: 1; /* Shake only once */
+  }
+  
+
+.color-selector {
+    border: 2px solid transparent; /* Default border */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.color-selector:hover {
+    transform: scale(1.1); /* Slightly enlarge on hover */
+    border: 2px solid #fff; /* White border on hover */
+}
+
+.color-selector.selected {
+    border: 2px solid #686767; /* Dark border for the selected color */
+}
+
+
+@media (max-width: 560px){
+
+.serv{
+
+  padding: 0 30px !important;
+
+} 
+
+}
+
+.typing-title p {
+	position: relative;
+	color: hsl(216, 73%, 48%);
+	font-weight: bold!important;
+	font-size: large;
+	font-family: "Anonymous Pro", monospace!important;
+	letter-spacing: 0.75px!important;
+	overflow: hidden;
+	border-right: solid hsl(0, 0%, 80%);
+	white-space: nowrap;
+
+	/* Animation Definitions */
+	animation: typewriter 20s steps(10) 1 normal both, /* Total duration including pause */
+	  blinkTextCursor 1000ms infinite;
+}
+
+@keyframes typewriter {
+	0% {
+		width: 0;
+		opacity: 1;
+	}
+	5% {
+		width: 100%;
+		opacity: 1;
+	}
+	25% {
+		width: 100%;
+		opacity: 1; /* Fully visible during pause */
+	}
+	75% {
+		width: 100%;
+		opacity: 1; /* Fully visible during pause */
+	}
+	95% {
+		width: 100%;
+		opacity: 1; /* Still visible before fading out */
+	}
+	100% {
+		width: 100%;
+		opacity: 0; /* Fade out at the end */
+	}
+}
+
+@keyframes blinkTextCursor {
+	from, to {
+		border-color: transparent;
+	}
+}
+
+
+
+
+
+
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Orange
+
+*/
+
+
+
+/* 1. Template Yellow */
+
+.purple1 {
+
+	.background {
+
+		background-color: rgba(231,215,56,0.4);
+
+	}
+
+
+
+	.preloader .spinner .double-bounce1,
+
+	.preloader .spinner .double-bounce2 {
+
+		background: #cb84bf;
+
+	}
+
+
+
+	.lnk:hover,
+
+	.button:hover {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.lnk:hover .ion,
+
+	.button:hover .ion {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.lnk:hover .arrow:before,
+
+	.button:hover .arrow:before,
+
+	.lnk:hover .arrow:after,
+
+	.button:hover .arrow:after {
+
+		background: #cb84bf;
+
+	}
+
+
+
+	/* input:focus,
+
+	textarea:focus,
+
+	button:focus {
+
+		border-bottom: 1px solid #cb84bf;
+
+	} */
+
+
+
+	button:hover {
+
+		border-bottom: 1px solid #cb84bf;
+
+	}
+
+
+
+	.header .top-menu ul li:hover a,
+
+	.header .top-menu ul li.active a {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.header .top-menu ul li:hover a .icon,
+
+	.header .top-menu ul li.active a .icon,
+
+	.header .top-menu ul li:hover a .link,
+
+	.header .top-menu ul li.active a .link {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.card-started:after {
+
+		background: -moz-linear-gradient(-45deg, rgba(219, 157, 208, 1) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(219, 157, 208, 1) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(219, 157, 208, 1) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	}
+
+
+
+	/* .card-started .profile .image:before {
+
+		background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	} */
+
+	.card-started .profile .image:before {
+
+		background: -moz-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(203, 132, 191, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(203, 132, 191, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(203, 132, 191, 0.4) 0%, rgba(203, 132, 191, 0.01) 100%);
+	}
+	
+
+	.card-started .profile .subtitle {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.card-started .profile .social a:hover .ion,
+
+	.card-started .profile .social a:hover .fab,
+
+	.card-started .profile .social a:hover .fas {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.content .title:before {
+
+		background: -moz-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(181, 101, 167, 0.53) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	}
+
+
+
+	.service-items .service-item .icon {
+
+		color: #cb84bf;
+
+		background: -moz-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	}
+
+
+
+	.pricing-items .pricing-item .icon {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.pricing-items .pricing-item .feature-list ul li strong {
+
+		background: rgba(255, 0, 255, 0.4);
+
+	}
+
+
+
+	.fuct-items .fuct-item .icon {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.resume-title .icon,
+
+	.skill-title .icon {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.resume-items .resume-item.active .date {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.resume-items .resume-item.active .date:before {
+
+		background: #cb84bf;
+
+	}
+
+
+
+	.skills-list ul li .progress .percentage {
+
+		background: #cb84bf;
+
+	}
+
+
+
+	.content.works .filter-menu .f_btn.active {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.box-item .image .info:before {
+
+		background: -moz-linear-gradient(-45deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgb(201, 125, 201) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(203, 132, 191, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	}
+
+
+
+	.post-box .blog-content blockquote {
+
+		border-left: 2px solid #cb84bf;
+
+	}
+
+
+
+	.post-box .blog-content ul.list-style li:before {
+
+		background: #cb84bf;
+
+	}
+
+
+
+	.post-box .post-comments li .comment-info .name h6 {
+
+		color: #cb84bf;
+
+	}
+
+
+
+	.background.gradient {
+
+		background: #50a3a2;
+
+		background: -webkit-linear-gradient(top left, #d76d77 0%, #cb84bf 100%);
+
+		/*background: linear-gradient(to bottom right, #d76d77 0%, #cb84bf100%);*/
+
+		background: linear-gradient(to bottom right, #cb84bf 0%, #872676 100%);
+
+
+
+
+
+	}
+
+
+
+	/*
+
+	New Styles
+
+	*/
+
+
+
+	.skills-list.list ul li .name:before {
+
+	color: #cb84bf;
+
+	}
+
+
+
+	.skills-list.dotted ul li .progress .da span {
+
+	background: #cb84bf!important;
+
+	}
+
+
+
+	.skills-list.circles .progress .bar, 
+
+	.skills-list.circles .progress.p51 .fill, 
+
+	.skills-list.circles .progress.p52 .fill, 
+
+	.skills-list.circles .progress.p53 .fill, 
+
+	.skills-list.circles .progress.p54 .fill, 
+
+	.skills-list.circles .progress.p55 .fill, 
+
+	.skills-list.circles .progress.p56 .fill, 
+
+	.skills-list.circles .progress.p57 .fill, 
+
+	.skills-list.circles .progress.p58 .fill, 
+
+	.skills-list.circles .progress.p59 .fill, 
+
+	.skills-list.circles .progress.p60 .fill, 
+
+	.skills-list.circles .progress.p61 .fill, 
+
+	.skills-list.circles .progress.p62 .fill, 
+
+	.skills-list.circles .progress.p63 .fill, 
+
+	.skills-list.circles .progress.p64 .fill, 
+
+	.skills-list.circles .progress.p65 .fill, 
+
+	.skills-list.circles .progress.p66 .fill, 
+
+	.skills-list.circles .progress.p67 .fill, 
+
+	.skills-list.circles .progress.p68 .fill, 
+
+	.skills-list.circles .progress.p69 .fill, 
+
+	.skills-list.circles .progress.p70 .fill, 
+
+	.skills-list.circles .progress.p71 .fill, 
+
+	.skills-list.circles .progress.p72 .fill, 
+
+	.skills-list.circles .progress.p73 .fill, 
+
+	.skills-list.circles .progress.p74 .fill, 
+
+	.skills-list.circles .progress.p75 .fill, 
+
+	.skills-list.circles .progress.p76 .fill, 
+
+	.skills-list.circles .progress.p77 .fill, 
+
+	.skills-list.circles .progress.p78 .fill, 
+
+	.skills-list.circles .progress.p79 .fill, 
+
+	.skills-list.circles .progress.p80 .fill, 
+
+	.skills-list.circles .progress.p81 .fill, 
+
+	.skills-list.circles .progress.p82 .fill, 
+
+	.skills-list.circles .progress.p83 .fill, 
+
+	.skills-list.circles .progress.p84 .fill, 
+
+	.skills-list.circles .progress.p85 .fill, 
+
+	.skills-list.circles .progress.p86 .fill, 
+
+	.skills-list.circles .progress.p87 .fill, 
+
+	.skills-list.circles .progress.p88 .fill, 
+
+	.skills-list.circles .progress.p89 .fill, 
+
+	.skills-list.circles .progress.p90 .fill, 
+
+	.skills-list.circles .progress.p91 .fill, 
+
+	.skills-list.circles .progress.p92 .fill, 
+
+	.skills-list.circles .progress.p93 .fill, 
+
+	.skills-list.circles .progress.p94 .fill, 
+
+	.skills-list.circles .progress.p95 .fill, 
+
+	.skills-list.circles .progress.p96 .fill, 
+
+	.skills-list.circles .progress.p97 .fill, 
+
+	.skills-list.circles .progress.p98 .fill, 
+
+	.skills-list.circles .progress.p99 .fill, 
+
+	.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #cb84bf;
+
+	}
+
+
+
+	/* input:focus,
+
+	textarea:focus {
+
+	border-color: #cb84bf;
+
+	} */
+
+
+
+	.card-started .profile .subtitle, 
+
+	.card-started .profile .typed-cursor {
+
+	color: #cb84bf;
+
+	}
+
+
+
+	.content .title .first-word {
+
+	color: #cb84bf;
+
+	}
+
+
+
+	.content .title::first-letter,
+
+	.content .title .first-letter::first-letter {
+
+	color: #cb84bf;
+
+	}
+
+
+
+	.new-skin .service-items .service-item .icon {
+
+	background: #cb84bf!important;
+
+	}
+
+
+
+	.resume-items .resume-item.active .date {
+
+	border-color: #cb84bf;
+
+	}
+
+
+
+	.box-item:hover .desc .name {
+
+	color: #cb84bf; 
+
+	}
+
+
+
+	.new-skin .info-list ul li strong {
+
+	background: #cb84bf;
+
+	}
+
+
+
+	.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #cb84bf;
+
+	}
+
+
+
+	.revs-carousel .owl-dot.active {
+
+	background: #cb84bf;
+
+	}
+	
+	.typing-title p {
+		color: #cb84bf;
+	}
+
+	.social a:hover span {
+		color: #cb84bf;
+	}
+
+	.skills-list.list ul li span {
+		color: #cb84bf;
+	}
+	.pay-code span {
+		color: #cb84bf;
+	}
+
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.blue {
+.background {
+
+	background-color: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #3959d8;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #3959d8;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #3959d8;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #3959d8;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 0px solid #3959d8;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 0px solid #3959d8;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #3959d8;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #3959d8;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #3959d8;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #3959d8;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #3959d8;
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #3959d8;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #3959d8;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #3959d8;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #3959d8;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #3959d8;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #3959d8;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #3959d8;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #3959d8;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #3959d8;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #3959d8;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #758ce6  0%, #3959d8 100%);
+
+	background: linear-gradient(to bottom right, #758ce6  0%, #3959d8 100%);
+
+}
+
+
+
+/*
+
+	New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+	color: #3959d8;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+	background: #3959d8!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #3959d8;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+	border-color: #3959d8;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+	color: #3959d8;
+
+}
+
+
+
+.content .title .first-word {
+
+	color: #3959d8;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+	color: #3959d8;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+	background: #3959d8!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	border-color: #3959d8;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+	color: #3959d8;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+	background: #3959d8;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #3959d8;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+	background: #3959d8;
+
+}
+.typing-title p {
+	color: #3959d8;
+}
+
+.social a:hover span {
+	color: #3959d8;
+}
+
+.skills-list.list ul li span {
+	color: #3959d8;
+}
+.pay-code span {
+	color: #3959d8;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Orange
+*/
+
+/* 1. Template Orange */
+
+.orange {
+.background {
+	background-color: rgba(255, 152, 0, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #ff9800;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #ff9800;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #ff9800;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #ff9800;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #ff9800;
+} */
+
+button:hover {
+	border-bottom: 1px solid #ff9800;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #ff9800;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #ff9800;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #ff9800;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #ff9800;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #ff9800;
+	background: -moz-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #ff9800;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(255, 152, 0, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #ff9800;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #ff9800;
+}
+
+.resume-items .resume-item.active .date {
+	color: #ff9800;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #ff9800;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #ff9800;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #ff9800;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 152, 0, 0.4) 0%, rgba(255, 152, 0, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #ff9800;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #ff9800;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #ff9800;
+}
+
+.background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #d76d77 0%, #ff9800 100%);
+	background: linear-gradient(to bottom right, #d76d77 0%, #ff9800 100%);
+}
+
+/*
+  New Styles
+*/
+
+.skills-list.list ul li .name:before {
+  color: #ff9800;
+}
+
+.skills-list.dotted ul li .progress .da span {
+  background: #ff9800!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+  border: 0.09em solid #ff9800;
+}
+
+/* input:focus,
+textarea:focus {
+  border-color: #ff9800;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+  color: #ff9800;
+}
+
+.content .title .first-word {
+  color: #ff9800;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+  color: #ff9800;
+}
+
+.new-skin .service-items .service-item .icon {
+  background: #ff9800!important;
+}
+
+.resume-items .resume-item.active .date {
+  border-color: #ff9800;
+}
+
+.box-item:hover .desc .name {
+  color: #ff9800;
+}
+
+.new-skin .info-list ul li strong {
+  background: #ff9800;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+  border-color: #ff9800;
+}
+
+.revs-carousel .owl-dot.active {
+  background: #ff9800;
+}
+
+.typing-title p {
+	color: #ff9800;
+}
+
+.social a:hover span {
+    color: #ff9800;
+} 
+.skills-list.list ul li span {
+	color: #ff9800;
+}
+.pay-code span {
+	color: #ff9800;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Maroon
+
+*/
+
+
+
+/* 1. Template Maroon */
+
+.brown {
+.background {
+
+	background-color: rgba(112, 24, 48, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #aa6f39;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #aa6f39;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #aa6f39;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #aa6f39;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #aa6f39;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #aa6f39;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #aa6f39;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #aa6f39;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #aa6f39;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #aa6f39;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #aa6f39;
+
+	background: -moz-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #aa6f39;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(112, 24, 48, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #aa6f39;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #aa6f39;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #aa6f39;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #aa6f39;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #aa6f39;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #aa6f39;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(170, 111, 57, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #aa6f39;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #aa6f39;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #aa6f39;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #cfa075  0%, #aa6f39 100%);
+
+	background: linear-gradient(to bottom right, #cfa075  0%, #aa6f39 100%);
+
+}
+
+
+
+/*
+
+	New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+	color: #aa6f39;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+	background: #aa6f39!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #aa6f39;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+	border-color: #aa6f39;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+	color: #aa6f39;
+
+}
+
+
+
+.content .title .first-word {
+
+	color: #aa6f39;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+	color: #aa6f39;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+	background: #aa6f39!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	border-color: #aa6f39;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+	color: #aa6f39;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+	background: #aa6f39;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #aa6f39;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+	background: #aa6f39;
+
+}
+
+.typing-title p {
+	color: #aa6f39;
+}
+
+.social a:hover span {
+    color: #aa6f39;
+} 
+.skills-list.list ul li span {
+	color: #aa6f39;
+}
+.pay-code span {
+	color: #aa6f39;
+}
+}
+
+/* TABLE OF CONTENTS
+
+	1. Template Copper
+
+*/
+
+
+
+/* 1. Template Copper */
+
+.copper {
+.background {
+
+	background-color: rgba(232, 103, 107, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #ba9765;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #ba9765;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #ba9765;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #ba9765;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #ba9765;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #ba9765;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #ba9765;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #ba9765;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #ba9765;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #ba9765;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #ba9765;
+
+	background: -moz-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #ba9765;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(232, 103, 107, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #ba9765;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #ba9765;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #ba9765;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #ba9765;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #ba9765;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #ba9765;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(99, 82, 70, 0.4) 0%, rgba(99, 82, 70, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #ba9765;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #ba9765;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #ba9765;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #635246 0%, #ba9765 100%);
+
+	background: linear-gradient(to bottom right, #635246 0%, #ba9765 100%);
+
+}
+
+
+
+/*
+
+  New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+  color: #ba9765;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+  background: #ba9765!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+  border: 0.09em solid #ba9765;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+  border-color: #ba9765;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+  color: #ba9765;
+
+}
+
+
+
+.content .title .first-word {
+
+  color: #ba9765;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+  color: #ba9765;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+  background: #ba9765!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+  border-color: #ba9765;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+  color: #ba9765;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+  background: #ba9765;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+  border-color: #ba9765;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+  background: #ba9765;
+
+}
+
+.typing-title p {
+	color: #ba9765;
+}
+
+.social a:hover span {
+    color: #ba9765;
+} 
+.skills-list.list ul li span {
+	color: #ba9765;
+}
+.pay-code span {
+	color: #ba9765;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Orange
+
+*/
+
+
+
+/* 1. Template Yellow */
+
+.yellow {
+.background {
+
+	background-color: rgba(231,215,56,0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #cbb800;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #cbb800;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #cbb800;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #cbb800;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #cbb800;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #cbb800;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #cbb800;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #cbb800;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #cbb800;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #cbb800;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #cbb800;
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #cbb800;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(255, 251, 0, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #cbb800;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #cbb800;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #cbb800;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #cbb800;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #cbb800;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #cbb800;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #cbb800;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #cbb800;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #cbb800;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #d76d77 0%, #cbb800 100%);
+
+	/*background: linear-gradient(to bottom right, #d76d77 0%, #cbb800 100%);*/
+
+	background: linear-gradient(to bottom right, #cbb800 0%, #fee818 100%);
+
+
+
+
+
+}
+
+
+
+/*
+
+  New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+  color: #cbb800;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+  background: #cbb800!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+  border: 0.09em solid #cbb800;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+  border-color: #cbb800;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+  color: #cbb800;
+
+}
+
+
+
+.content .title .first-word {
+
+  color: #cbb800;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+  color: #cbb800;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+  background: #cbb800!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+  border-color: #cbb800;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+  color: #cbb800; 
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+  background: #cbb800;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+  border-color: #cbb800;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+  background: #cbb800;
+
+}
+
+.typing-title p {
+	color: #cbb800;
+}
+
+.social a:hover span {
+    color: #cbb800;
+} 
+.skills-list.list ul li span {
+	color: #cbb800;
+}
+.pay-code span {
+	color: #cbb800;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Red New
+
+*/
+
+
+
+/* 1. Template Red New */
+
+.red {
+	.background {
+	
+		background-color: rgba(199, 91, 122, 0.4);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #C7253E;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #C7253E;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #C7253E;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #C7253E;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #C7253E;
+	
+		background: -moz-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(160, 35, 52, 0.4) 0%, rgba(160, 35, 52, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(255, 251, 0, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #C7253E;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #C7253E;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(199, 91, 122, 0.01) 0%, rgba(199, 91, 122, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(199, 91, 122, 0.01) 0%, rgba(199, 91, 122, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(199, 91, 122, 0.01) 0%, rgba(199, 91, 122, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #C7253E;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #C7253E;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #C7253E;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #E85C0D;
+	
+		background: -webkit-linear-gradient(top left, #d76d77 0%, #821131 100%);
+	
+		/*background: linear-gradient(to bottom right, #d76d77 0%, #cbb800 100%);*/
+	
+		background: linear-gradient(to bottom right, #d76d77 0%, #821131 100%);
+	
+	
+	
+	
+	
+	}
+	
+	
+	
+	/*
+	
+	  New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+	  color: #C7253E;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+	  background: #C7253E!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+	  border: 0.09em solid #C7253E;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+	  border-color: #C7253E;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+	  color: #C7253E;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+	  color: #C7253E;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+	  color: #C7253E;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+	  background: #C7253E!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+	  border-color: #C7253E;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+	  color: #C7253E; 
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+	  background: #C7253E;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+	  border-color: #C7253E;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+	  background: #C7253E;
+	
+	}
+	
+	.typing-title p {
+		color: #C7253E;
+	}
+	
+	.social a:hover span {
+		color: #C7253E;
+	} 
+	.skills-list.list ul li span {
+		color: #C7253E;
+	}
+	.pay-code span {
+		color: #C7253E;
+	}
+	}
+
+	/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Maroon
+
+*/
+
+
+
+/* 1. Template Maroon */
+
+.maroon {
+.background {
+
+	background-color: rgba(112, 24, 48, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #800000;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #800000;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #800000;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #800000;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #800000;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #800000;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #800000;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #800000;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #800000;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #800000;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #800000;
+
+	background: -moz-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #800000;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(112, 24, 48, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #800000;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #800000;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #800000;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #800000;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #800000;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #800000;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(112, 24, 48, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #800000;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #800000;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #800000;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #e5c4c4  0%, #800000 100%);
+
+	background: linear-gradient(to bottom right, #e5c4c4  0%, #800000 100%);
+
+}
+
+
+
+/*
+
+	New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+	color: #800000;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+	background: #800000!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #800000;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+	border-color: #800000;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+	color: #800000;
+
+}
+
+
+
+.content .title .first-word {
+
+	color: #800000;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+	color: #800000;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+	background: #800000!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	border-color: #800000;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+	color: #800000;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+	background: #800000;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #800000;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+	background: #800000;
+
+}
+
+.typing-title p {
+	color: #800000;
+}
+
+.social a:hover span {
+    color: #800000;
+} 
+.skills-list.list ul li span {
+	color: #800000;
+}
+.pay-code span {
+	color: #800000;
+}
+}
+
+/**
+* Ryan - Resume/CV/vCard Template (HTML)
+* Version: 2.5
+* Author: beshleyua
+* Author URL: http://themeforest.net/user/beshleyua
+* Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Green
+*/
+
+/* 1. Template Green */
+.green {
+.background {
+	background-color: rgba(120, 204, 109, 0.4);
+  }
+  
+  .preloader .spinner .double-bounce1,
+  .preloader .spinner .double-bounce2 {
+	background: #78cc6d;
+  }
+  
+  .lnk:hover,
+  .button:hover {
+	color: #78cc6d;
+  }
+  
+  .lnk:hover .ion,
+  .button:hover .ion {
+	color: #78cc6d;
+  }
+  
+  .lnk:hover .arrow:before,
+  .button:hover .arrow:before,
+  .lnk:hover .arrow:after,
+  .button:hover .arrow:after {
+	background: #78cc6d;
+  }
+  
+  /* input:focus,
+  textarea:focus,
+  button:focus {
+	border-bottom: 1px solid #78cc6d;
+  } */
+  
+  button:hover {
+	border-bottom: 1px solid #78cc6d;
+  }
+  
+  .header .top-menu ul li:hover a,
+  .header .top-menu ul li.active a {
+	color: #78cc6d;
+  }
+  
+  .header .top-menu ul li:hover a .icon,
+  .header .top-menu ul li.active a .icon,
+  .header .top-menu ul li:hover a .link,
+  .header .top-menu ul li.active a .link {
+	color: #78cc6d;
+  }
+  
+  .card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  }
+  
+  .card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  }
+  
+  .card-started .profile .subtitle {
+	color: #78cc6d;
+  }
+  
+  .card-started .profile .social a:hover .ion,
+  .card-started .profile .social a:hover .fab,
+  .card-started .profile .social a:hover .fas {
+	color: #78cc6d;
+  }
+  
+  .content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  }
+  
+  .service-items .service-item .icon {
+	color: #78cc6d;
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  }
+  
+  .pricing-items .pricing-item .icon {
+	color: #78cc6d;
+  }
+  
+  .pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(120, 204, 109, 0.4);
+  }
+  
+  .fuct-items .fuct-item .icon {
+	color: #78cc6d;
+  }
+  
+  .resume-title .icon,
+  .skill-title .icon {
+	color: #78cc6d;
+  }
+  
+  .resume-items .resume-item.active .date {
+	color: #78cc6d;
+  }
+  
+  .resume-items .resume-item.active .date:before {
+	background: #78cc6d;
+  }
+  
+  .skills-list ul li .progress .percentage {
+	background: #78cc6d;
+  }
+  
+  .content.works .filter-menu .f_btn.active {
+	color: #78cc6d;
+  }
+  
+  .box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  }
+  
+  .post-box .blog-content blockquote {
+	border-left: 2px solid #78cc6d;
+  }
+  
+  .post-box .blog-content ul.list-style li:before {
+	background: #78cc6d;
+  }
+  
+  .post-box .post-comments li .comment-info .name h6 {
+	color: #78cc6d;
+  }
+  
+  .background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #50a3a2 0%, #78cc6d 100%);
+	background: linear-gradient(to bottom right, #50a3a2 0%, #78cc6d 100%);
+  }
+  
+  /*
+	New Styles
+  */
+  
+  .skills-list.list ul li .name:before {
+	color: #78cc6d;
+  }
+  
+  .skills-list.dotted ul li .progress .da span {
+	background: #78cc6d!important;
+  }
+  
+  .skills-list.circles .progress .bar, 
+  .skills-list.circles .progress.p51 .fill, 
+  .skills-list.circles .progress.p52 .fill, 
+  .skills-list.circles .progress.p53 .fill, 
+  .skills-list.circles .progress.p54 .fill, 
+  .skills-list.circles .progress.p55 .fill, 
+  .skills-list.circles .progress.p56 .fill, 
+  .skills-list.circles .progress.p57 .fill, 
+  .skills-list.circles .progress.p58 .fill, 
+  .skills-list.circles .progress.p59 .fill, 
+  .skills-list.circles .progress.p60 .fill, 
+  .skills-list.circles .progress.p61 .fill, 
+  .skills-list.circles .progress.p62 .fill, 
+  .skills-list.circles .progress.p63 .fill, 
+  .skills-list.circles .progress.p64 .fill, 
+  .skills-list.circles .progress.p65 .fill, 
+  .skills-list.circles .progress.p66 .fill, 
+  .skills-list.circles .progress.p67 .fill, 
+  .skills-list.circles .progress.p68 .fill, 
+  .skills-list.circles .progress.p69 .fill, 
+  .skills-list.circles .progress.p70 .fill, 
+  .skills-list.circles .progress.p71 .fill, 
+  .skills-list.circles .progress.p72 .fill, 
+  .skills-list.circles .progress.p73 .fill, 
+  .skills-list.circles .progress.p74 .fill, 
+  .skills-list.circles .progress.p75 .fill, 
+  .skills-list.circles .progress.p76 .fill, 
+  .skills-list.circles .progress.p77 .fill, 
+  .skills-list.circles .progress.p78 .fill, 
+  .skills-list.circles .progress.p79 .fill, 
+  .skills-list.circles .progress.p80 .fill, 
+  .skills-list.circles .progress.p81 .fill, 
+  .skills-list.circles .progress.p82 .fill, 
+  .skills-list.circles .progress.p83 .fill, 
+  .skills-list.circles .progress.p84 .fill, 
+  .skills-list.circles .progress.p85 .fill, 
+  .skills-list.circles .progress.p86 .fill, 
+  .skills-list.circles .progress.p87 .fill, 
+  .skills-list.circles .progress.p88 .fill, 
+  .skills-list.circles .progress.p89 .fill, 
+  .skills-list.circles .progress.p90 .fill, 
+  .skills-list.circles .progress.p91 .fill, 
+  .skills-list.circles .progress.p92 .fill, 
+  .skills-list.circles .progress.p93 .fill, 
+  .skills-list.circles .progress.p94 .fill, 
+  .skills-list.circles .progress.p95 .fill, 
+  .skills-list.circles .progress.p96 .fill, 
+  .skills-list.circles .progress.p97 .fill, 
+  .skills-list.circles .progress.p98 .fill, 
+  .skills-list.circles .progress.p99 .fill, 
+  .skills-list.circles .progress.p100 .fill {
+	border: 0.09em solid #78cc6d;
+  }
+  
+  /* input:focus,
+  textarea:focus {
+	border-color: #78cc6d;
+  } */
+  
+  .card-started .profile .subtitle, 
+  .card-started .profile .typed-cursor {
+	color: #78cc6d;
+  }
+  
+  .content .title .first-word {
+	color: #78cc6d;
+  }
+  
+  .content .title::first-letter,
+  .content .title .first-letter::first-letter {
+	color: #78cc6d;
+  }
+  
+  .new-skin .service-items .service-item .icon {
+	background: #78cc6d!important;
+  }
+  
+  .resume-items .resume-item.active .date {
+	border-color: #78cc6d;
+  }
+  
+  .box-item:hover .desc .name {
+	color: #78cc6d;
+  }
+  
+  .new-skin .info-list ul li strong {
+	background: #78cc6d;
+  }
+  
+  .revs-carousel .owl-dots .owl-dot {
+	border-color: #78cc6d;
+  }
+  
+  .revs-carousel .owl-dot.active {
+	background: #78cc6d;
+  }
+
+  .typing-title p {
+	color: #78cc6d;
+}
+
+.social a:hover span {
+    color: #78cc6d;
+} 
+.skills-list.list ul li span {
+	color: #78cc6d;
+}
+.pay-code span {
+	color: #78cc6d;
+}
+}
+
+/**
+
+* Ryan - Resume/CV/vCard Template (HTML)
+
+* Version: 2.5
+
+* Author: beshleyua
+
+* Author URL: http://themeforest.net/user/beshleyua
+
+* Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Green
+
+*/
+
+
+
+/* 1. Template Green */
+
+.darkgreen {
+
+.background {
+
+	background-color: rgba(120, 204, 109, 0.4);
+  
+  }
+  
+  
+  
+  .preloader .spinner .double-bounce1,
+  
+  .preloader .spinner .double-bounce2 {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  .lnk:hover,
+  
+  .button:hover {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .lnk:hover .ion,
+  
+  .button:hover .ion {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .lnk:hover .arrow:before,
+  
+  .button:hover .arrow:before,
+  
+  .lnk:hover .arrow:after,
+  
+  .button:hover .arrow:after {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  /* input:focus,
+  
+  textarea:focus,
+  
+  button:focus {
+  
+	border-bottom: 1px solid #2e838c;
+  
+  } */
+  
+  
+  
+  button:hover {
+  
+	border-bottom: 1px solid #2e838c;
+  
+  }
+  
+  
+  
+  .header .top-menu ul li:hover a,
+  
+  .header .top-menu ul li.active a {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .header .top-menu ul li:hover a .icon,
+  
+  .header .top-menu ul li.active a .icon,
+  
+  .header .top-menu ul li:hover a .link,
+  
+  .header .top-menu ul li.active a .link {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .card-started:after {
+  
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: linear-gradient(135deg, #6dccbe66 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+  }
+  
+  
+  
+  .card-started .profile .image:before {
+  
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: linear-gradient(135deg, rgb(87 184 193) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+  }
+  
+  
+  
+  .card-started .profile .subtitle {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .card-started .profile .social a:hover .ion,
+  
+  .card-started .profile .social a:hover .fab,
+  
+  .card-started .profile .social a:hover .fas {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .content .title:before {
+  
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: linear-gradient(135deg, rgb(46 131 140) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+  }
+  
+  
+  
+  .service-items .service-item .icon {
+  
+	color: #2e838c;
+  
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+  }
+  
+  
+  
+  .pricing-items .pricing-item .icon {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .pricing-items .pricing-item .feature-list ul li strong {
+  
+	background: rgba(120, 204, 109, 0.4);
+  
+  }
+  
+  
+  
+  .fuct-items .fuct-item .icon {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .resume-title .icon,
+  
+  .skill-title .icon {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .resume-items .resume-item.active .date {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .resume-items .resume-item.active .date:before {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  .skills-list ul li .progress .percentage {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  .content.works .filter-menu .f_btn.active {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .box-item .image .info:before {
+  
+	background: -moz-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: -webkit-linear-gradient(-45deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+	background: linear-gradient(135deg, rgba(120, 204, 109, 0.4) 0%, rgba(120, 204, 109, 0.01) 100%);
+  
+  }
+  
+  
+  
+  .post-box .blog-content blockquote {
+  
+	border-left: 2px solid #2e838c;
+  
+  }
+  
+  
+  
+  .post-box .blog-content ul.list-style li:before {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  .post-box .post-comments li .comment-info .name h6 {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .background.gradient {
+  
+	background: #50a3a2;
+  
+	background: -webkit-linear-gradient(top left, #50a3a2 0%, #2e838c 100%);
+  
+	background: linear-gradient(to bottom right, #57b8c1 0%, #14636b 100%);
+  
+  }
+  
+  
+  
+  /*
+  
+	New Styles
+  
+  */
+  
+  
+  
+  .skills-list.list ul li .name:before {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .skills-list.dotted ul li .progress .da span {
+  
+	background: #2e838c!important;
+  
+  }
+  
+  
+  
+  .skills-list.circles .progress .bar, 
+  
+  .skills-list.circles .progress.p51 .fill, 
+  
+  .skills-list.circles .progress.p52 .fill, 
+  
+  .skills-list.circles .progress.p53 .fill, 
+  
+  .skills-list.circles .progress.p54 .fill, 
+  
+  .skills-list.circles .progress.p55 .fill, 
+  
+  .skills-list.circles .progress.p56 .fill, 
+  
+  .skills-list.circles .progress.p57 .fill, 
+  
+  .skills-list.circles .progress.p58 .fill, 
+  
+  .skills-list.circles .progress.p59 .fill, 
+  
+  .skills-list.circles .progress.p60 .fill, 
+  
+  .skills-list.circles .progress.p61 .fill, 
+  
+  .skills-list.circles .progress.p62 .fill, 
+  
+  .skills-list.circles .progress.p63 .fill, 
+  
+  .skills-list.circles .progress.p64 .fill, 
+  
+  .skills-list.circles .progress.p65 .fill, 
+  
+  .skills-list.circles .progress.p66 .fill, 
+  
+  .skills-list.circles .progress.p67 .fill, 
+  
+  .skills-list.circles .progress.p68 .fill, 
+  
+  .skills-list.circles .progress.p69 .fill, 
+  
+  .skills-list.circles .progress.p70 .fill, 
+  
+  .skills-list.circles .progress.p71 .fill, 
+  
+  .skills-list.circles .progress.p72 .fill, 
+  
+  .skills-list.circles .progress.p73 .fill, 
+  
+  .skills-list.circles .progress.p74 .fill, 
+  
+  .skills-list.circles .progress.p75 .fill, 
+  
+  .skills-list.circles .progress.p76 .fill, 
+  
+  .skills-list.circles .progress.p77 .fill, 
+  
+  .skills-list.circles .progress.p78 .fill, 
+  
+  .skills-list.circles .progress.p79 .fill, 
+  
+  .skills-list.circles .progress.p80 .fill, 
+  
+  .skills-list.circles .progress.p81 .fill, 
+  
+  .skills-list.circles .progress.p82 .fill, 
+  
+  .skills-list.circles .progress.p83 .fill, 
+  
+  .skills-list.circles .progress.p84 .fill, 
+  
+  .skills-list.circles .progress.p85 .fill, 
+  
+  .skills-list.circles .progress.p86 .fill, 
+  
+  .skills-list.circles .progress.p87 .fill, 
+  
+  .skills-list.circles .progress.p88 .fill, 
+  
+  .skills-list.circles .progress.p89 .fill, 
+  
+  .skills-list.circles .progress.p90 .fill, 
+  
+  .skills-list.circles .progress.p91 .fill, 
+  
+  .skills-list.circles .progress.p92 .fill, 
+  
+  .skills-list.circles .progress.p93 .fill, 
+  
+  .skills-list.circles .progress.p94 .fill, 
+  
+  .skills-list.circles .progress.p95 .fill, 
+  
+  .skills-list.circles .progress.p96 .fill, 
+  
+  .skills-list.circles .progress.p97 .fill, 
+  
+  .skills-list.circles .progress.p98 .fill, 
+  
+  .skills-list.circles .progress.p99 .fill, 
+  
+  .skills-list.circles .progress.p100 .fill {
+  
+	border: 0.09em solid #2e838c;
+  
+  }
+  
+  
+  
+  /* input:focus,
+  
+  textarea:focus {
+  
+	border-color: #2e838c;
+  
+  } */
+  
+  
+  
+  .card-started .profile .subtitle, 
+  
+  .card-started .profile .typed-cursor {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .content .title .first-word {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .content .title::first-letter,
+  
+  .content .title .first-letter::first-letter {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .new-skin .service-items .service-item .icon {
+  
+	background: #2e838c!important;
+  
+  }
+  
+  
+  
+  .resume-items .resume-item.active .date {
+  
+	border-color: #2e838c;
+  
+  }
+  
+  
+  
+  .box-item:hover .desc .name {
+  
+	color: #2e838c;
+  
+  }
+  
+  
+  
+  .new-skin .info-list ul li strong {
+  
+	background: #2e838c;
+  
+  }
+  
+  
+  
+  .revs-carousel .owl-dots .owl-dot {
+  
+	border-color: #2e838c;
+  
+  }
+  
+  
+  
+  .revs-carousel .owl-dot.active {
+  
+	background: #2e838c;
+  
+  }
+
+  .typing-title p {
+	color: #2e838c;
+}
+
+.social a:hover span {
+    color: #2e838c;
+} 
+.skills-list.list ul li span {
+	color: #2e838c;
+}
+.pay-code span {
+	color: #2e838c;
+}
+}
+
+.glowing-text {
+	font-size: 2rem; /* Adjust size as needed */
+	font-weight: bold;
+	color: #fff; /* Base color of the text */
+	background: linear-gradient(45deg, #FFB365, #FF5371, #FF027B, #79278D); /* Smooth gradient transition */
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	position: relative;
+	animation: glowing 1.5s infinite alternate;
+  }
+  
+/* IMPORTANT CSS FOR THEME CHANGE TO BE APPLIED TO ALL THEME */
+
+/* .typing-title p {
+	color: #ff5e94;
+}
+
+.social a:hover span {
+    color: #ff5e94;
+} 
+.skills-list.list ul li span {
+	color: #cb84bf;
+} */
+
+.input-aside button {
+	border: none;
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Orange
+
+*/
+
+
+
+/* 1. Template Yellow */
+
+.yellowoccur {
+.background {
+
+	background-color: rgba(231,215,56,0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #ddaf50;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #ddaf50;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #ddaf50;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #ddaf50;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #ddaf50;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #ddaf50;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #ddaf50;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #ddaf50;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgb(221 175 80) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgb(221 175 80) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #ddaf50;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #ddaf50;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgb(221 175 80) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #ddaf50;
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgb(221 175 80) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #ddaf50;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(255, 251, 0, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #ddaf50;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #ddaf50;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #ddaf50;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #ddaf50;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #ddaf50;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #ddaf50;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(255, 251, 0, 0.4) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgb(221 175 80) 0%, rgba(255, 251, 0, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #ddaf50;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #ddaf50;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #ddaf50;
+
+}
+
+
+
+.background.gradient {
+
+	background: #ddaf50;
+
+	background: -webkit-linear-gradient(top left, #d76d77 0%, #ddaf50 100%);
+
+	/*background: linear-gradient(to bottom right, #d76d77 0%, #ddaf50100%);*/
+
+	background: linear-gradient(to bottom right, #ddaf50 0%, #ddaf50 100%);
+
+
+
+
+
+}
+
+
+
+/*
+
+  New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+  color: #ddaf50;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+  background: #ddaf50!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+  border: 0.09em solid #ddaf50;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+  border-color: #ddaf50;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+  color: #ddaf50;
+
+}
+
+
+
+.content .title .first-word {
+
+  color: #ddaf50;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+  color: #ddaf50;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+  background: #ddaf50!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+  border-color: #ddaf50;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+  color: #ddaf50; 
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+  background: #ddaf50;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+  border-color: #ddaf50;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+  background: #ddaf50;
+
+}
+
+.typing-title p {
+	color: #ddaf50;
+}
+
+.social a:hover span {
+    color: #ddaf50;
+} 
+.skills-list.list ul li span {
+	color: #ddaf50;
+}
+.pay-code span {
+	color: #ddaf50;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Blue
+*/
+
+/* 1. Template Blue */
+.teal {
+.background {
+	background-color: rgba(8, 86, 193, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #2486ae;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #2486ae;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #2486ae;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #2486ae;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #2486ae;
+} */
+
+button:hover {
+	border-bottom: 1px solid #2486ae;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #2486ae;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #2486ae;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #2486ae;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #2486ae;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #2486ae;
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #2486ae;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(8, 86, 193, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #2486ae;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #2486ae;
+}
+
+.resume-items .resume-item.active .date {
+	color: #2486ae;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #2486ae;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #2486ae;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #2486ae;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #2486ae;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #2486ae;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #2486ae;
+}
+
+.background.gradient {
+	background: #5dbdcd;
+	background: -webkit-linear-gradient(top left, #5dbdcd 0%, #2486ae 100%);
+	background: linear-gradient(to bottom right, #5dbdcd 0%, #2486ae 100%);
+}
+
+/*
+	New Styles
+*/
+
+.skills-list.list ul li .name:before {
+	color: #2486ae;
+}
+
+.skills-list.dotted ul li .progress .da span {
+	background: #2486ae!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+	border: 0.09em solid #2486ae;
+}
+
+/* input:focus,
+textarea:focus {
+	border-color: #2486ae;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+	color: #2486ae;
+}
+
+.content .title .first-word {
+	color: #2486ae;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+	color: #2486ae;
+}
+
+.new-skin .service-items .service-item .icon {
+	background: #2486ae!important;
+}
+
+.resume-items .resume-item.active .date {
+	border-color: #2486ae;
+}
+
+.box-item:hover .desc .name {
+	color: #2486ae;
+}
+
+.new-skin .info-list ul li strong {
+	background: #2486ae;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+	border-color: #2486ae;
+}
+
+.revs-carousel .owl-dot.active {
+	background: #2486ae;
+}
+.typing-title p {
+	color: #2486ae;
+}
+
+.social a:hover span {
+    color: #2486ae;
+} 
+.skills-list.list ul li span {
+	color: #2486ae;
+}
+.pay-code span {
+	color: #2486ae;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Blue
+*/
+
+/* 1. Template Blue */
+.seablue {
+.background {
+	background-color: rgba(8, 86, 193, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #0856c1;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #0856c1;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #0856c1;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #0856c1;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #0856c1;
+} */
+
+button:hover {
+	border-bottom: 1px solid #0856c1;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #0856c1;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #0856c1;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #0856c1;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #0856c1;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #0856c1;
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #0856c1;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(8, 86, 193, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #0856c1;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #0856c1;
+}
+
+.resume-items .resume-item.active .date {
+	color: #0856c1;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #0856c1;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #0856c1;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #0856c1;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #0856c1;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #0856c1;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #0856c1;
+}
+
+.background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #48b1bf 0%, #0856c1 100%);
+	background: linear-gradient(to bottom right, #48b1bf 0%, #0856c1 100%);
+}
+
+/*
+	New Styles
+*/
+
+.skills-list.list ul li .name:before {
+	color: #0856c1;
+}
+
+.skills-list.dotted ul li .progress .da span {
+	background: #0856c1!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+	border: 0.09em solid #0856c1;
+}
+
+/* input:focus,
+textarea:focus {
+	border-color: #0856c1;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+	color: #0856c1;
+}
+
+.content .title .first-word {
+	color: #0856c1;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+	color: #0856c1;
+}
+
+.new-skin .service-items .service-item .icon {
+	background: #0856c1!important;
+}
+
+.resume-items .resume-item.active .date {
+	border-color: #0856c1;
+}
+
+.box-item:hover .desc .name {
+	color: #0856c1;
+}
+
+.new-skin .info-list ul li strong {
+	background: #0856c1;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+	border-color: #0856c1;
+}
+
+.revs-carousel .owl-dot.active {
+	background: #0856c1;
+}
+.typing-title p {
+	color: #0856c1;
+}
+
+.social a:hover span {
+    color: #0856c1;
+} 
+.skills-list.list ul li span {
+	color: #0856c1;
+}
+.pay-code span {
+	color: #0856c1;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Red
+*/
+
+/* 1. Template Red */
+.brightred {
+.background {
+	background-color: rgba(232, 103, 107, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #e8676b;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #e8676b;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #e8676b;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #e8676b;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #e8676b;
+} */
+
+button:hover {
+	border-bottom: 1px solid #e8676b;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #e8676b;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #e8676b;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #e8676b;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #e8676b;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #e8676b;
+	background: -moz-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #e8676b;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(232, 103, 107, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #e8676b;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #e8676b;
+}
+
+.resume-items .resume-item.active .date {
+	color: #e8676b;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #e8676b;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #e8676b;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #e8676b;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(232, 103, 107, 0.4) 0%, rgba(232, 103, 107, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #e8676b;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #e8676b;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #e8676b;
+}
+
+.background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #c33764 0%, #e8676b 100%);
+	background: linear-gradient(to bottom right, #c33764 0%, #e8676b 100%);
+}
+
+/*
+  New Styles
+*/
+
+.skills-list.list ul li .name:before {
+  color: #e8676b;
+}
+
+.skills-list.dotted ul li .progress .da span {
+  background: #e8676b!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+  border: 0.09em solid #e8676b;
+}
+
+/* input:focus,
+textarea:focus {
+  border-color: #e8676b;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+  color: #e8676b;
+}
+
+.content .title .first-word {
+  color: #e8676b;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+  color: #e8676b;
+}
+
+.new-skin .service-items .service-item .icon {
+  background: #e8676b!important;
+}
+
+.resume-items .resume-item.active .date {
+  border-color: #e8676b;
+}
+
+.box-item:hover .desc .name {
+  color: #e8676b;
+}
+
+.new-skin .info-list ul li strong {
+  background: #e8676b;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+  border-color: #e8676b;
+}
+
+.revs-carousel .owl-dot.active {
+  background: #e8676b;
+}
+
+.typing-title p {
+	color: #e8676b;
+}
+
+.social a:hover span {
+    color: #e8676b;
+} 
+.skills-list.list ul li span {
+	color: #e8676b;
+}
+.pay-code span {
+	color: #e8676b;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Purple
+*/
+
+/* 1. Template Purple */
+.brightpurple {
+.background {
+	background-color: rgba(196, 70, 218, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #c446da;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #c446da;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #c446da;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #c446da;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #c446da;
+} */
+
+button:hover {
+	border-bottom: 1px solid #c446da;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #c446da;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #c446da;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #c446da;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #c446da;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #c446da;
+	background: -moz-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #c446da;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(196, 70, 218, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #c446da;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #c446da;
+}
+
+.resume-items .resume-item.active .date {
+	color: #c446da;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #c446da;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #c446da;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #c446da;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(196, 70, 218, 0.4) 0%, rgba(196, 70, 218, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #c446da;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #c446da;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #c446da;
+}
+
+.background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #c33764 0%, #c446da 100%);
+	background: linear-gradient(to bottom right, #c33764 0%, #c446da 100%);
+}
+
+/*
+  New Styles
+*/
+
+.skills-list.list ul li .name:before {
+  color: #c446da;
+}
+
+.skills-list.dotted ul li .progress .da span {
+  background: #c446da!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+  border: 0.09em solid #c446da;
+}
+
+/* input:focus,
+textarea:focus {
+  border-color: #c446da;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+  color: #c446da;
+}
+
+.content .title .first-word {
+  color: #c446da;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+  color: #c446da;
+}
+
+.new-skin .service-items .service-item .icon {
+  background: #c446da!important;
+}
+
+.resume-items .resume-item.active .date {
+  border-color: #c446da;
+}
+
+.box-item:hover .desc .name {
+  color: #c446da;
+}
+
+.new-skin .info-list ul li strong {
+  background: #c446da;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+  border-color: #c446da;
+}
+
+.revs-carousel .owl-dot.active {
+  background: #c446da;
+}
+
+.typing-title p {
+	color: #c446da;
+}
+
+.social a:hover span {
+    color: #c446da;
+} 
+.skills-list.list ul li span {
+	color: #c446da;
+}
+.pay-code span {
+	color: #c446da;
+}
+}
+
+/**
+*	Ryan - Resume/CV/vCard Template (HTML)
+*	Version: 2.5
+*	Author: beshleyua
+*	Author URL: http://themeforest.net/user/beshleyua
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+**/
+
+/* TABLE OF CONTENTS
+	1. Template Pink
+*/
+
+/* 1. Template Pink */
+
+.brightpink {
+.background {
+	background-color: rgba(255, 94, 148, 0.4);
+}
+
+.preloader .spinner .double-bounce1,
+.preloader .spinner .double-bounce2 {
+	background: #ff5e94;
+}
+
+.lnk:hover,
+.button:hover {
+	color: #ff5e94;
+}
+
+.lnk:hover .ion,
+.button:hover .ion {
+	color: #ff5e94;
+}
+
+.lnk:hover .arrow:before,
+.button:hover .arrow:before,
+.lnk:hover .arrow:after,
+.button:hover .arrow:after {
+	background: #ff5e94;
+}
+
+/* input:focus,
+textarea:focus,
+button:focus {
+	border-bottom: 1px solid #ff5e94;
+} */
+
+button:hover {
+	border-bottom: 1px solid #ff5e94;
+}
+
+.header .top-menu ul li:hover a,
+.header .top-menu ul li.active a {
+	color: #ff5e94;
+}
+
+.header .top-menu ul li:hover a .icon,
+.header .top-menu ul li.active a .icon,
+.header .top-menu ul li:hover a .link,
+.header .top-menu ul li.active a .link {
+	color: #ff5e94;
+}
+
+.card-started:after {
+	background: -moz-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+}
+
+.card-started .profile .image:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+}
+
+.card-started .profile .subtitle {
+	color: #ff5e94;
+}
+
+.card-started .profile .social a:hover .ion,
+.card-started .profile .social a:hover .fab,
+.card-started .profile .social a:hover .fas {
+	color: #ff5e94;
+}
+
+.content .title:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+}
+
+.service-items .service-item .icon {
+	color: #ff5e94;
+	background: -moz-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+}
+
+.pricing-items .pricing-item .icon {
+	color: #ff5e94;
+}
+
+.pricing-items .pricing-item .feature-list ul li strong {
+	background: rgba(255, 94, 148, 0.4);
+}
+
+.fuct-items .fuct-item .icon {
+	color: #ff5e94;
+}
+
+.resume-title .icon,
+.skill-title .icon {
+	color: #ff5e94;
+}
+
+.resume-items .resume-item.active .date {
+	color: #ff5e94;
+}
+
+.resume-items .resume-item.active .date:before {
+	background: #ff5e94;
+}
+
+.skills-list ul li .progress .percentage {
+	background: #ff5e94;
+}
+
+.content.works .filter-menu .f_btn.active {
+	color: #ff5e94;
+}
+
+.box-item .image .info:before {
+	background: -moz-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: -webkit-linear-gradient(-45deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+	background: linear-gradient(135deg, rgba(255, 94, 148, 0.4) 0%, rgba(255, 94, 148, 0.01) 100%);
+}
+
+.post-box .blog-content blockquote {
+	border-left: 2px solid #ff5e94;
+}
+
+.post-box .blog-content ul.list-style li:before {
+	background: #ff5e94;
+}
+
+.post-box .post-comments li .comment-info .name h6 {
+	color: #ff5e94;
+}
+
+.background.gradient {
+	background: #50a3a2;
+	background: -webkit-linear-gradient(top left, #61045f 0%, #ff5e94 100%);
+	background: linear-gradient(to bottom right, #61045f 0%, #ff5e94 100%);
+}
+
+/*
+  New Styles
+*/
+
+.skills-list.list ul li .name:before {
+  color: #ff5e94;
+}
+
+.skills-list.dotted ul li .progress .da span {
+  background: #ff5e94!important;
+}
+
+.skills-list.circles .progress .bar, 
+.skills-list.circles .progress.p51 .fill, 
+.skills-list.circles .progress.p52 .fill, 
+.skills-list.circles .progress.p53 .fill, 
+.skills-list.circles .progress.p54 .fill, 
+.skills-list.circles .progress.p55 .fill, 
+.skills-list.circles .progress.p56 .fill, 
+.skills-list.circles .progress.p57 .fill, 
+.skills-list.circles .progress.p58 .fill, 
+.skills-list.circles .progress.p59 .fill, 
+.skills-list.circles .progress.p60 .fill, 
+.skills-list.circles .progress.p61 .fill, 
+.skills-list.circles .progress.p62 .fill, 
+.skills-list.circles .progress.p63 .fill, 
+.skills-list.circles .progress.p64 .fill, 
+.skills-list.circles .progress.p65 .fill, 
+.skills-list.circles .progress.p66 .fill, 
+.skills-list.circles .progress.p67 .fill, 
+.skills-list.circles .progress.p68 .fill, 
+.skills-list.circles .progress.p69 .fill, 
+.skills-list.circles .progress.p70 .fill, 
+.skills-list.circles .progress.p71 .fill, 
+.skills-list.circles .progress.p72 .fill, 
+.skills-list.circles .progress.p73 .fill, 
+.skills-list.circles .progress.p74 .fill, 
+.skills-list.circles .progress.p75 .fill, 
+.skills-list.circles .progress.p76 .fill, 
+.skills-list.circles .progress.p77 .fill, 
+.skills-list.circles .progress.p78 .fill, 
+.skills-list.circles .progress.p79 .fill, 
+.skills-list.circles .progress.p80 .fill, 
+.skills-list.circles .progress.p81 .fill, 
+.skills-list.circles .progress.p82 .fill, 
+.skills-list.circles .progress.p83 .fill, 
+.skills-list.circles .progress.p84 .fill, 
+.skills-list.circles .progress.p85 .fill, 
+.skills-list.circles .progress.p86 .fill, 
+.skills-list.circles .progress.p87 .fill, 
+.skills-list.circles .progress.p88 .fill, 
+.skills-list.circles .progress.p89 .fill, 
+.skills-list.circles .progress.p90 .fill, 
+.skills-list.circles .progress.p91 .fill, 
+.skills-list.circles .progress.p92 .fill, 
+.skills-list.circles .progress.p93 .fill, 
+.skills-list.circles .progress.p94 .fill, 
+.skills-list.circles .progress.p95 .fill, 
+.skills-list.circles .progress.p96 .fill, 
+.skills-list.circles .progress.p97 .fill, 
+.skills-list.circles .progress.p98 .fill, 
+.skills-list.circles .progress.p99 .fill, 
+.skills-list.circles .progress.p100 .fill {
+  border: 0.09em solid #ff5e94;
+}
+
+/* input:focus,
+textarea:focus {
+  border-color: #ff5e94;
+} */
+
+.card-started .profile .subtitle, 
+.card-started .profile .typed-cursor {
+  color: #ff5e94;
+}
+
+.content .title .first-word {
+  color: #ff5e94;
+}
+
+.content .title::first-letter,
+.content .title .first-letter::first-letter {
+  color: #ff5e94;
+}
+
+.new-skin .service-items .service-item .icon {
+  background: #ff5e94!important;
+}
+
+.resume-items .resume-item.active .date {
+  border-color: #ff5e94;
+}
+
+.box-item:hover .desc .name {
+  color: #ff5e94;
+}
+
+.new-skin .info-list ul li strong {
+  background: #ff5e94;
+}
+
+.revs-carousel .owl-dots .owl-dot {
+  border-color: #ff5e94;
+}
+
+.revs-carousel .owl-dot.active {
+  background: #ff5e94;
+}
+
+.typing-title p {
+	color: #ff5e94;
+}
+
+.social a:hover span {
+    color: #ff5e94;
+} 
+.skills-list.list ul li span {
+	color: #ff5e94;
+}
+.pay-code span {
+	color: #ff5e94;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.darkblue {
+.background {
+
+	background-color: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #11003b;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #11003b;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #11003b;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #11003b;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #11003b;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #11003b;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #11003b;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #11003b;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #11003b;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #11003b;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #11003b;
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #11003b;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #11003b;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #11003b;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #11003b;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #11003b;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #11003b;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #11003b;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #11003b;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #11003b;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #11003b;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #040959 0%, #11003b 100%);
+
+	background: linear-gradient(to bottom right, #040959 0%, #11003b 100%);
+
+}
+
+
+
+/*
+
+	New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+	color: #11003b;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+	background: #11003b!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #11003b;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+	border-color: #11003b;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+	color: #11003b;
+
+}
+
+
+
+.content .title .first-word {
+
+	color: #11003b;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+	color: #11003b;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+	background: #11003b!important;
+
+}
+
+ 
+
+.resume-items .resume-item.active .date {
+
+	border-color: #11003b;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+	color: #11003b;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+	background: #11003b;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #11003b;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+	background: #11003b;
+
+}
+
+.typing-title p {
+	color: #11003b;
+}
+
+.social a:hover span {
+    color: #11003b;
+} 
+.skills-list.list ul li span {
+	color: #11003b;
+}
+.pay-code span {
+	color: #11003b;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.naveblue {
+.background {
+
+	background-color: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.preloader .spinner .double-bounce1,
+
+.preloader .spinner .double-bounce2 {
+
+	background: #063e7c;
+
+}
+
+
+
+.lnk:hover,
+
+.button:hover {
+
+	color: #063e7c;
+
+}
+
+
+
+.lnk:hover .ion,
+
+.button:hover .ion {
+
+	color: #063e7c;
+
+}
+
+
+
+.lnk:hover .arrow:before,
+
+.button:hover .arrow:before,
+
+.lnk:hover .arrow:after,
+
+.button:hover .arrow:after {
+
+	background: #063e7c;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus,
+
+button:focus {
+
+	border-bottom: 1px solid #063e7c;
+
+} */
+
+
+
+button:hover {
+
+	border-bottom: 1px solid #063e7c;
+
+}
+
+
+
+.header .top-menu ul li:hover a,
+
+.header .top-menu ul li.active a {
+
+	color: #063e7c;
+
+}
+
+
+
+.header .top-menu ul li:hover a .icon,
+
+.header .top-menu ul li.active a .icon,
+
+.header .top-menu ul li:hover a .link,
+
+.header .top-menu ul li.active a .link {
+
+	color: #063e7c;
+
+}
+
+
+
+.card-started:after {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .image:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.card-started .profile .subtitle {
+
+	color: #063e7c;
+
+}
+
+
+
+.card-started .profile .social a:hover .ion,
+
+.card-started .profile .social a:hover .fab,
+
+.card-started .profile .social a:hover .fas {
+
+	color: #063e7c;
+
+}
+
+
+
+.content .title:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.service-items .service-item .icon {
+
+	color: #063e7c;
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.pricing-items .pricing-item .icon {
+
+	color: #063e7c;
+
+}
+
+
+
+.pricing-items .pricing-item .feature-list ul li strong {
+
+	background: rgba(8, 86, 193, 0.4);
+
+}
+
+
+
+.fuct-items .fuct-item .icon {
+
+	color: #063e7c;
+
+}
+
+
+
+.resume-title .icon,
+
+.skill-title .icon {
+
+	color: #063e7c;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	color: #063e7c;
+
+}
+
+
+
+.resume-items .resume-item.active .date:before {
+
+	background: #063e7c;
+
+}
+
+
+
+.skills-list ul li .progress .percentage {
+
+	background: #063e7c;
+
+}
+
+
+
+.content.works .filter-menu .f_btn.active {
+
+	color: #063e7c;
+
+}
+
+
+
+.box-item .image .info:before {
+
+	background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+	background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+
+}
+
+
+
+.post-box .blog-content blockquote {
+
+	border-left: 2px solid #063e7c;
+
+}
+
+
+
+.post-box .blog-content ul.list-style li:before {
+
+	background: #063e7c;
+
+}
+
+
+
+.post-box .post-comments li .comment-info .name h6 {
+
+	color: #063e7c;
+
+}
+
+
+
+.background.gradient {
+
+	background: #50a3a2;
+
+	background: -webkit-linear-gradient(top left, #499cd6 0%, #063e7c 100%);
+
+	background: linear-gradient(to bottom right, #499cd6 0%, #063e7c 100%);
+
+}
+
+
+
+/*
+
+	New Styles
+
+*/
+
+
+
+.skills-list.list ul li .name:before {
+
+	color: #063e7c;
+
+}
+
+
+
+.skills-list.dotted ul li .progress .da span {
+
+	background: #063e7c!important;
+
+}
+
+
+
+.skills-list.circles .progress .bar, 
+
+.skills-list.circles .progress.p51 .fill, 
+
+.skills-list.circles .progress.p52 .fill, 
+
+.skills-list.circles .progress.p53 .fill, 
+
+.skills-list.circles .progress.p54 .fill, 
+
+.skills-list.circles .progress.p55 .fill, 
+
+.skills-list.circles .progress.p56 .fill, 
+
+.skills-list.circles .progress.p57 .fill, 
+
+.skills-list.circles .progress.p58 .fill, 
+
+.skills-list.circles .progress.p59 .fill, 
+
+.skills-list.circles .progress.p60 .fill, 
+
+.skills-list.circles .progress.p61 .fill, 
+
+.skills-list.circles .progress.p62 .fill, 
+
+.skills-list.circles .progress.p63 .fill, 
+
+.skills-list.circles .progress.p64 .fill, 
+
+.skills-list.circles .progress.p65 .fill, 
+
+.skills-list.circles .progress.p66 .fill, 
+
+.skills-list.circles .progress.p67 .fill, 
+
+.skills-list.circles .progress.p68 .fill, 
+
+.skills-list.circles .progress.p69 .fill, 
+
+.skills-list.circles .progress.p70 .fill, 
+
+.skills-list.circles .progress.p71 .fill, 
+
+.skills-list.circles .progress.p72 .fill, 
+
+.skills-list.circles .progress.p73 .fill, 
+
+.skills-list.circles .progress.p74 .fill, 
+
+.skills-list.circles .progress.p75 .fill, 
+
+.skills-list.circles .progress.p76 .fill, 
+
+.skills-list.circles .progress.p77 .fill, 
+
+.skills-list.circles .progress.p78 .fill, 
+
+.skills-list.circles .progress.p79 .fill, 
+
+.skills-list.circles .progress.p80 .fill, 
+
+.skills-list.circles .progress.p81 .fill, 
+
+.skills-list.circles .progress.p82 .fill, 
+
+.skills-list.circles .progress.p83 .fill, 
+
+.skills-list.circles .progress.p84 .fill, 
+
+.skills-list.circles .progress.p85 .fill, 
+
+.skills-list.circles .progress.p86 .fill, 
+
+.skills-list.circles .progress.p87 .fill, 
+
+.skills-list.circles .progress.p88 .fill, 
+
+.skills-list.circles .progress.p89 .fill, 
+
+.skills-list.circles .progress.p90 .fill, 
+
+.skills-list.circles .progress.p91 .fill, 
+
+.skills-list.circles .progress.p92 .fill, 
+
+.skills-list.circles .progress.p93 .fill, 
+
+.skills-list.circles .progress.p94 .fill, 
+
+.skills-list.circles .progress.p95 .fill, 
+
+.skills-list.circles .progress.p96 .fill, 
+
+.skills-list.circles .progress.p97 .fill, 
+
+.skills-list.circles .progress.p98 .fill, 
+
+.skills-list.circles .progress.p99 .fill, 
+
+.skills-list.circles .progress.p100 .fill {
+
+	border: 0.09em solid #063e7c;
+
+}
+
+
+
+/* input:focus,
+
+textarea:focus {
+
+	border-color: #063e7c;
+
+} */
+
+
+
+.card-started .profile .subtitle, 
+
+.card-started .profile .typed-cursor {
+
+	color: #063e7c;
+
+}
+
+
+
+.content .title .first-word {
+
+	color: #063e7c;
+
+}
+
+
+
+.content .title::first-letter,
+
+.content .title .first-letter::first-letter {
+
+	color: #063e7c;
+
+}
+
+
+
+.new-skin .service-items .service-item .icon {
+
+	background: #063e7c!important;
+
+}
+
+
+
+.resume-items .resume-item.active .date {
+
+	border-color: #063e7c;
+
+}
+
+
+
+.box-item:hover .desc .name {
+
+	color: #063e7c;
+
+}
+
+
+
+.new-skin .info-list ul li strong {
+
+	background: #063e7c;
+
+}
+
+
+
+.revs-carousel .owl-dots .owl-dot {
+
+	border-color: #063e7c;
+
+}
+
+
+
+.revs-carousel .owl-dot.active {
+
+	background: #063e7c;
+
+}
+
+.typing-title p {
+	color: #063e7c;
+}
+
+.social a:hover span {
+    color: #063e7c;
+} 
+.skills-list.list ul li span {
+	color: #063e7c;
+}
+.pay-code span {
+	color: #063e7c;
+}
+}
+
+/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.brightgreen {
+	.background {
+	
+		background-color: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #c3ed58;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #c3ed58;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(-45deg, rgba(253, 255, 248, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(253, 255, 248, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(253, 255, 248, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+	}
+	
+	
+	
+	/* .card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(8, 86, 193, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+	} */
+
+	.card-started .profile .image:before {
+
+		background: -moz-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(195, 237, 88, 0.01) 100%);
+
+		background: -webkit-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(195, 237, 88, 0.01) 100%);
+
+		background: linear-gradient(135deg, rgba(195, 237, 88, 0.4) 0%, rgba(195, 237, 88, 0.01) 100%);
+
+	}
+	
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(169, 204, 80, 0.4) 0%, rgba(169, 204, 80, 0.01) 100%);
+
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #c3ed58;
+	
+		background: -moz-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(169, 204, 80, 0.4) 0%, rgba(169, 204, 80, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(-45deg, rgba(195, 237, 88, 0.4) 0%, rgba(8, 86, 193, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(169, 204, 80, 0.4) 0%, rgba(169, 204, 80, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #c3ed58;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #6d7d45;
+	
+		background: -webkit-linear-gradient(top left, #b3de45 0%, #c3ed58 100%);
+	
+		background: linear-gradient(to bottom right, #b3de45 0%, #c3ed58 100%);
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #c3ed58!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #c3ed58;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+		border-color: #c3ed58;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #c3ed58!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #c3ed58;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #c3ed58;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #c3ed58;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #c3ed58;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #c3ed58;
+	
+	}
+	
+	.typing-title p {
+		color: #c3ed58;
+	}
+	
+	.social a:hover span {
+		color: #c3ed58;
+	} 
+	.skills-list.list ul li span {
+		color: #c3ed58;
+	}
+	.pay-code span {
+		color: #c3ed58;
+	}
+	}
+
+	/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.moon {
+	.background {
+	
+		background-color: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #303030;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #303030;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #303030;
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #303030;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #303030;
+	
+		background: -webkit-linear-gradient(top left, #808080 0%, #303030 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #303030!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #303030;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+		border-color: #303030;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #303030!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #303030;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #303030;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #303030;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #303030;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #303030;
+	
+	}
+	
+	.typing-title p {
+		color: #303030;
+	}
+	
+	.social a:hover span {
+		color: #303030;
+	} 
+	.skills-list.list ul li span {
+		color: #303030;
+	}
+	.pay-code span {
+		color: #303030;
+	}
+	}
+
+		/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.night {
+	.background {
+	
+		background-color: rgba(0, 0, 0, 0.8);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+/* 	
+	input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #1a1a1a;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #1a1a1a;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #1a1a1a;
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #1a1a1a;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #1a1a1a;
+	
+		background: -webkit-linear-gradient(top left, #808080 0%, #1a1a1a 100%);
+	
+		background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #1a1a1a!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #1a1a1a;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+		border-color: #1a1a1a;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #1a1a1a!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #1a1a1a;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #1a1a1a;
+	
+	}
+	
+	.typing-title p {
+		color: #1a1a1a;
+	}
+	
+	.social a:hover span {
+		color: #1a1a1a;
+	} 
+	.skills-list.list ul li span {
+		color: #1a1a1a;
+	}
+	.pay-code span {
+		color: #1a1a1a;
+	}
+	}
+
+			/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.brightyellow {
+	.background {
+	
+		background-color: rgba(0, 0, 0, 0.8);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #ebeb50;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #ebeb50;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #ebeb50;
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #ebeb50;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #f2f564;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #ebeb50;
+	
+		background: -webkit-linear-gradient(top left, #f0f07d 0%, #eef230 100%);
+	
+		background: linear-gradient(135deg, #f0f07d 0%, #eef230 100%);
+
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #ebeb50!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #ebeb50;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+		border-color: #ebeb50;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #ebeb50!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #ebeb50;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #ebeb50;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #ebeb50;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #ebeb50;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #ebeb50;
+	
+	}
+	
+	.typing-title p {
+		color: #ebeb50;
+	}
+	
+	.social a:hover span {
+		color: #ebeb50;
+	} 
+	.skills-list.list ul li span {
+		color: #ebeb50;
+	}
+	.pay-code span {
+		color: #ebeb50;
+	}
+	}
+
+				/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.skyblue {
+	.background {
+	
+		background-color: rgba(0, 0, 0, 0.8);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #29a3f0;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #29a3f0;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(100, 200, 255, 0.4) 0%, rgba(100, 200, 255, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(100, 200, 255, 0.4) 0%, rgba(100, 200, 255, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(100, 200, 255, 0.4) 0%, rgba(100, 200, 255, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #29a3f0;
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(100, 200, 255, 0.4) 0%, rgba(100, 200, 255, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(100, 200, 255, 0.4) 0%, rgba(100, 200, 255, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #29a3f0;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #29a3f0;
+	
+		background: -webkit-linear-gradient(top left, #29a3f0 0%, #0485d6 100%);
+	
+		background: linear-gradient(135deg, #29a3f0 0%, #0485d6 100%);
+
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #29a3f0!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #29a3f0;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus {
+	
+		border-color: #29a3f0;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #29a3f0!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #29a3f0;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #29a3f0;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #29a3f0;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #29a3f0;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #29a3f0;
+	
+	}
+	
+	.typing-title p {
+		color: #29a3f0;
+	}
+	
+	.social a:hover span {
+		color: #29a3f0;
+	} 
+	.skills-list.list ul li span {
+		color: #29a3f0;
+	}
+	.pay-code span {
+		color: #29a3f0;
+	}
+	}
+
+					/**
+
+*	Ryan - Resume/CV/vCard Template (HTML)
+
+*	Version: 2.5
+
+*	Author: beshleyua
+
+*	Author URL: http://themeforest.net/user/beshleyua
+
+*	Copyright © Cvio by beshleyua. All Rights Reserved.
+
+**/
+
+
+
+/* TABLE OF CONTENTS
+
+	1. Template Blue
+
+*/
+
+
+
+/* 1. Template Blue */
+
+.hotpink {
+	.background {
+	
+		background-color: rgba(0, 0, 0, 0.8);
+	
+	}
+	
+	
+	
+	.preloader .spinner .double-bounce1,
+	
+	.preloader .spinner .double-bounce2 {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	.lnk:hover,
+	
+	.button:hover {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.lnk:hover .ion,
+	
+	.button:hover .ion {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.lnk:hover .arrow:before,
+	
+	.button:hover .arrow:before,
+	
+	.lnk:hover .arrow:after,
+	
+	.button:hover .arrow:after {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	/* input:focus,
+	
+	textarea:focus,
+	
+	button:focus {
+	
+		border-bottom: 1px solid #f23097;
+	
+	} */
+	
+	
+	
+	button:hover {
+	
+		border-bottom: 1px solid #f23097;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a,
+	
+	.header .top-menu ul li.active a {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.header .top-menu ul li:hover a .icon,
+	
+	.header .top-menu ul li.active a .icon,
+	
+	.header .top-menu ul li:hover a .link,
+	
+	.header .top-menu ul li.active a .link {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.card-started:after {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 48, 151, 0.4) 0%, rgba(242, 48, 151, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.card-started .profile .image:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 48, 151, 0.4) 0%, rgba(242, 48, 151, 0.01) 100%);
+
+	}
+	
+	
+	
+	.card-started .profile .subtitle {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.card-started .profile .social a:hover .ion,
+	
+	.card-started .profile .social a:hover .fab,
+	
+	.card-started .profile .social a:hover .fas {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.content .title:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 48, 151, 0.4) 0%, rgba(242, 48, 151, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.service-items .service-item .icon {
+	
+		color: #f23097;
+	
+		background: -moz-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(48, 48, 48, 0.4) 0%, rgba(48, 48, 48, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 48, 151, 0.4) 0%, rgba(242, 48, 151, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .icon {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.pricing-items .pricing-item .feature-list ul li strong {
+	
+		background: rgba(8, 86, 193, 0.4);
+	
+	}
+	
+	
+	
+	.fuct-items .fuct-item .icon {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.resume-title .icon,
+	
+	.skill-title .icon {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date:before {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	.skills-list ul li .progress .percentage {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	.content.works .filter-menu .f_btn.active {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.box-item .image .info:before {
+	
+		background: -moz-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: -webkit-linear-gradient(135deg, rgba(242, 245, 100, 0.4) 0%, rgba(242, 245, 100, 0.01) 100%);
+	
+		background: linear-gradient(135deg, rgba(242, 48, 151, 0.4) 0%, rgba(242, 48, 151, 0.01) 100%);
+	
+	}
+	
+	
+	
+	.post-box .blog-content blockquote {
+	
+		border-left: 2px solid #f23097;
+	
+	}
+	
+	
+	
+	.post-box .blog-content ul.list-style li:before {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	.post-box .post-comments li .comment-info .name h6 {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.background.gradient {
+	
+		background: #f23097;
+	
+		background: -webkit-linear-gradient(top left, #f067b1 0%, #ed0c84 100%);
+	
+		background: linear-gradient(135deg, #f067b1 0%, #ed0c84 100%);
+
+	
+	}
+	
+	
+	
+	/*
+	
+		New Styles
+	
+	*/
+	
+	
+	
+	.skills-list.list ul li .name:before {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.skills-list.dotted ul li .progress .da span {
+	
+		background: #f23097!important;
+	
+	}
+	
+	
+	
+	.skills-list.circles .progress .bar, 
+	
+	.skills-list.circles .progress.p51 .fill, 
+	
+	.skills-list.circles .progress.p52 .fill, 
+	
+	.skills-list.circles .progress.p53 .fill, 
+	
+	.skills-list.circles .progress.p54 .fill, 
+	
+	.skills-list.circles .progress.p55 .fill, 
+	
+	.skills-list.circles .progress.p56 .fill, 
+	
+	.skills-list.circles .progress.p57 .fill, 
+	
+	.skills-list.circles .progress.p58 .fill, 
+	
+	.skills-list.circles .progress.p59 .fill, 
+	
+	.skills-list.circles .progress.p60 .fill, 
+	
+	.skills-list.circles .progress.p61 .fill, 
+	
+	.skills-list.circles .progress.p62 .fill, 
+	
+	.skills-list.circles .progress.p63 .fill, 
+	
+	.skills-list.circles .progress.p64 .fill, 
+	
+	.skills-list.circles .progress.p65 .fill, 
+	
+	.skills-list.circles .progress.p66 .fill, 
+	
+	.skills-list.circles .progress.p67 .fill, 
+	
+	.skills-list.circles .progress.p68 .fill, 
+	
+	.skills-list.circles .progress.p69 .fill, 
+	
+	.skills-list.circles .progress.p70 .fill, 
+	
+	.skills-list.circles .progress.p71 .fill, 
+	
+	.skills-list.circles .progress.p72 .fill, 
+	
+	.skills-list.circles .progress.p73 .fill, 
+	
+	.skills-list.circles .progress.p74 .fill, 
+	
+	.skills-list.circles .progress.p75 .fill, 
+	
+	.skills-list.circles .progress.p76 .fill, 
+	
+	.skills-list.circles .progress.p77 .fill, 
+	
+	.skills-list.circles .progress.p78 .fill, 
+	
+	.skills-list.circles .progress.p79 .fill, 
+	
+	.skills-list.circles .progress.p80 .fill, 
+	
+	.skills-list.circles .progress.p81 .fill, 
+	
+	.skills-list.circles .progress.p82 .fill, 
+	
+	.skills-list.circles .progress.p83 .fill, 
+	
+	.skills-list.circles .progress.p84 .fill, 
+	
+	.skills-list.circles .progress.p85 .fill, 
+	
+	.skills-list.circles .progress.p86 .fill, 
+	
+	.skills-list.circles .progress.p87 .fill, 
+	
+	.skills-list.circles .progress.p88 .fill, 
+	
+	.skills-list.circles .progress.p89 .fill, 
+	
+	.skills-list.circles .progress.p90 .fill, 
+	
+	.skills-list.circles .progress.p91 .fill, 
+	
+	.skills-list.circles .progress.p92 .fill, 
+	
+	.skills-list.circles .progress.p93 .fill, 
+	
+	.skills-list.circles .progress.p94 .fill, 
+	
+	.skills-list.circles .progress.p95 .fill, 
+	
+	.skills-list.circles .progress.p96 .fill, 
+	
+	.skills-list.circles .progress.p97 .fill, 
+	
+	.skills-list.circles .progress.p98 .fill, 
+	
+	.skills-list.circles .progress.p99 .fill, 
+	
+	.skills-list.circles .progress.p100 .fill {
+	
+		border: 0.09em solid #f23097;
+	
+	}
+	
+	
+/* 	
+	input:focus,
+	
+	textarea:focus {
+	
+		border-color: #f23097;
+	
+	} */
+	
+	
+	
+	.card-started .profile .subtitle, 
+	
+	.card-started .profile .typed-cursor {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.content .title .first-word {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.content .title::first-letter,
+	
+	.content .title .first-letter::first-letter {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.new-skin .service-items .service-item .icon {
+	
+		background: #f23097!important;
+	
+	}
+	
+	
+	
+	.resume-items .resume-item.active .date {
+	
+		border-color: #f23097;
+	
+	}
+	
+	
+	
+	.box-item:hover .desc .name {
+	
+		color: #f23097;
+	
+	}
+	
+	
+	
+	.new-skin .info-list ul li strong {
+	
+		background: #f23097;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dots .owl-dot {
+	
+		border-color: #f23097;
+	
+	}
+	
+	
+	
+	.revs-carousel .owl-dot.active {
+	
+		background: #f23097;
+	
+	}
+	
+	.typing-title p {
+		color: #f23097;
+	}
+	
+	.social a:hover span {
+		color: #f23097;
+	} 
+	.skills-list.list ul li span {
+		color: #f23097;
+	}
+	.pay-code span {
+		color: #f23097;
+	}
+	}
+
+	.input {
+		border: 2px solid transparent;
+		width: 15em;
+		height: 2.5em;
+		padding-left: 0.8em;
+		outline: none;
+		overflow: hidden;
+		background-color: #F3F3F3;
+		border-radius: 10px;
+		transition: all 0.5s;
+	  }
+	  
+	  .input:hover,
+	  .input:focus {
+		border: 2px solid #4A9DEC;
+		box-shadow: 0px 0px 0px 7px rgb(74, 157, 236, 20%);
+		background-color: white;
+	  }
+	  

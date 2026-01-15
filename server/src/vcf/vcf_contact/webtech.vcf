@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+N:web;;;
+FN:web
+ORG:web techneeq
+TEL;TYPE=work,voice;VALUE=uri;tel:4545454545
+EMAIL:wt.kraheja2024@gmail.com   
+REV:20250224T095709Z
+END:VCARD

@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "qr_codes" ALTER COLUMN "fileName" DROP NOT NULL,
+ALTER COLUMN "filePath" DROP NOT NULL;

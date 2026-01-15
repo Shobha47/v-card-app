@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+N:dam;;;
+FN:dam
+ORG:webtchneeq
+TEL;TYPE=work,voice;VALUE=uri;tel:8989898989
+EMAIL:dam@gmail.com   
+REV:20250222T103406Z
+END:VCARD
